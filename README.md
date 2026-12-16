@@ -7,7 +7,7 @@ Biorouter, through IDC's official hosted MCP server: find public cancer imaging
 collections, build cohorts from DICOM attributes, read clinical tables, run read-only
 SQL over the IDC index, and get viewer and download URLs.
 
-Current version: **0.2.1**
+Current version: **0.2.2**
 
 This is a Biorouter extension (a `.brxt` bundle). Install it from BAAM in Biorouter, or
 from a file:
